@@ -1,0 +1,49 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="Mobile\Android\Native\LiverpoolPocket\Results\ShoppingTestCases\**" />
+    <EmbeddedResource Remove="Mobile\Android\Native\LiverpoolPocket\Results\ShoppingTestCases\**" />
+    <None Remove="Mobile\Android\Native\LiverpoolPocket\Results\ShoppingTestCases\**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Appium.WebDriver" Version="8.2.0" />
+    <PackageReference Include="ClosedXML" Version="0.105.0" />
+    <PackageReference Include="ExtentReports" Version="5.0.4" />
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="18.4.0" />
+    <PackageReference Include="Microsoft.Playwright.NUnit" Version="1.59.0" />
+    <PackageReference Include="NUnit" Version="4.5.1" />
+    <PackageReference Include="NUnit.Analyzers" Version="4.12.0">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <PackageReference Include="NUnit3TestAdapter" Version="6.2.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Using Include="Microsoft.Playwright.NUnit" />
+    <Using Include="NUnit.Framework" />
+    <Using Include="System.Text.RegularExpressions" />
+    <Using Include="System.Threading.Tasks" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Desktop\macOS\" />
+    <Folder Include="Desktop\Windows\" />
+    <Folder Include="Mobile\Android\Native\LiverpoolPocket\Results\" />
+    <Folder Include="Mobile\Android\Web\" />
+    <Folder Include="Mobile\iOS\Native\" />
+    <Folder Include="Mobile\iOS\Web\" />
+    <Folder Include="API\" />
+    <Folder Include="Web\Liverpool\Results\" />
+  </ItemGroup>
+
+</Project>
